@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Estado de Transporte</title>
+    <item>
+      <title>Linea B interrumpida por falla t?cnica</title>
+      <description>No corre entre Leandro N. Alem y Los Incas.</description>
+    </item>
+    <item>
+      <title>Sarmiento con demoras</title>
+      <description>Servicio limitado por problemas operativos.</description>
+    </item>
+  </channel>
+</rss>
